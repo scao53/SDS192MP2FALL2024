@@ -1,0 +1,70 @@
+---
+title: "SDS192 Mini-Project 2"
+author: Section WRITE YOUR SECTION NUMBER HERE - WRITE GROUP LEADER NAME HERE | WRITE PARTNER NAME HERE
+output:
+  html_document:
+    toc: no
+    df_print: paged
+---
+
+```{r, message=FALSE, warning=FALSE, echo=FALSE}
+# Do not edit this chunk unless you know what you are doing
+knitr::opts_chunk$set(
+  echo = TRUE, message = FALSE, warning = FALSE
+)
+```
+
+```{r, echo=FALSE}
+# Load all packages here
+library(tidyverse)
+```
+
+```{r, echo=FALSE}
+# Import the data here:
+house <- read_csv("data/house.csv")
+family <- read_csv("data/family.csv")
+person <- read_csv("data/person.csv")
+```
+
+# Q1: Peer Evaluation Google Form
+
+Fill out the peer evaluation Google form to receive credit.
+
+
+
+# Q2: Introduction
+
+Write no more than 100 words here introducing the dataset and the question(s) motivating your analysis. ^[Here is an example footnote to be used as a citation.]
+
+
+
+# Q3: Data Wrangling 1
+
+Write no more than 200 words describing and interpreting your first table or graph here. 
+
+```{r}
+# Write your code to create your first table or graph here:
+
+```
+
+
+
+# Q4: Data Wrangling 2
+
+Write no more than 200 words describing and interpreting your second table or graph here. 
+
+```{r}
+# Write your code to create your second table or graph here:
+
+```
+
+
+
+# Q5: Summary
+
+Summarize the key takeaway from your analysis:
+1. Describe at least one ethical concern we should consider when analyzing this data (no more than 100 words). As a reminder of our ethics framework for this course: (1) What assumptions and commitments informed the design of this dataset? (2) Who has had a say in data collection and analysis regarding this dataset? Who has been excluded? (3) What are the benefits and harms of this dataset, and how are they distributed amongst diverse social groups? 
+2. Provide at least one policy implication for disabled people from the results of your data analysis (no more than 100 words). ^[Here is an example footnote to be used as a citation.] 
+
+
+
